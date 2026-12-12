@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Kehinde Mujeeb Adeyemo">
+  <meta name="description" content="A simple todo app built with HTML, CSS and JavaScript.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Todo App</title>
+
+  <link rel="stylesheet" href="Todo.css">
+</head>
+
+<body>
+
+  <main>
+    <h1>Todo App</h1>
+
+    <div class="todo-app">
+
+      <!-- Add Task Form -->
+      <form id="task-form">
+
+        <h2>Add a New Task</h2>
+
+        <label for="title-input">Task Title</label>
+        <input
+          type="text"
+          id="title-input"
+          placeholder="Enter task title"
+          required
+        >
+
+        <label for="date-input">Date</label>
+        <input type="date" id="date-input">
+
+        <label for="description-input">Description</label>
+        <textarea
+          id="description-input"
+          placeholder="Enter task description"
+          rows="3"
+        ></textarea>
+
+        <button type="submit" class="btn">
+          Add Task
+        </button>
+
+      </form>
+
+      <!-- Task Lists -->
+<div class="task-lists">
+
+  <!-- Pending Tasks -->
+  <section class="task-section pending-section">
+    <div class="section-header">
+      <h2>Pending Tasks</h2>
+      <span id="pending-count">0 pending</span>
+    </div>
+
+    <div id="pending-tasks">
+      <p class="empty-message">No pending tasks yet.</p>
+    </div>
+  </section>
+
+  <!-- Completed Tasks -->
+  <section class="task-section completed-section">
+    <div class="section-header">
+      <h2>Completed Tasks</h2>
+      <span id="completed-count">0 completed</span>
+    </div>
+
+    <div id="completed-tasks">
+      <p class="empty-message">No completed tasks yet.</p>
+    </div>
+  </section>
+
+</div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Todo App. All rights reserved.</p>
+    <p>Kehinde Mujeeb Adeyemo</p>
+  </footer>
+
+  <script src="Todo.js"></script>
+
+</body>
+</html>
